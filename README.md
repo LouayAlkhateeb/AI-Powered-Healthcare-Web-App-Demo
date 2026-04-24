@@ -14,7 +14,7 @@ This is a sample application built for demonstration purposes.
 | **Language** | TypeScript |
 | **Styling** | Tailwind CSS |
 | **UI Icons** | Lucide React |
-| **AI API** | APIFreeLLM |
+| **AI API** | Google Gemini |
 
 ---
 
