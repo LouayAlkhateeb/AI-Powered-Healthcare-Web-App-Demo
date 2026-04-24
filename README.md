@@ -4,6 +4,8 @@ A modern healthcare web application designed for NGOs to streamline patient inta
 
 This is a sample application built for demonstration purposes.
 
+You can test this app on Vercel: [https://ai-powered-healthcare-web-app-demo.vercel.app/](https://ai-powered-healthcare-web-app-demo.vercel.app/)
+
 ---
 
 ## Tech Stack
